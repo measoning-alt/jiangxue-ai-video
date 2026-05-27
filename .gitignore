@@ -1,0 +1,6 @@
+# Temp / cache files
+.DS_Store
+*.webp
+*_preview.png
+*_screenshot.png
+._*
